@@ -1,10 +1,17 @@
 {
   "Deploy": {
     "Project": {
-      "Name": "cloud developer 231125",
+      "Name": "Cloud Developer 231125",
       "Alias": "cloud-developer-231125",
       "Id": "5718a7bd-5ed6-456e-b8c4-83268cc2a45b",
+      "Url": "https://www.s1.umbraco.io/project/cloud-developer-231125",
       "Workspaces": [
+        {
+          "Id": "50f5d7f6-cbd4-43ec-8720-0968e04a6d66",
+          "Name": "Development",
+          "Type": "development",
+          "Url": "https://dev-cloud-developer-231125.euwest01.umbraco.io"
+        },
         {
           "Id": "8eba6898-9805-42e0-addc-a00ef70134fc",
           "Name": "Live",
